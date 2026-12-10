@@ -1,1 +1,1 @@
-{ "name": "rbx", "private": true, "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20" } }
+{ "name": "rbx", "private": true, "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20" }, "dependencies": { "undici": "^6.20.0" } }
