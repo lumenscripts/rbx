@@ -1,1 +1,1 @@
-{ "name": "rbx", "private": true, "main": "server.js", "scripts": { "start": "node server.js" } }
+{ "name": "rbx", "private": true, "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20" } }
